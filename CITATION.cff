@@ -1,0 +1,54 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this dataset using the version DOI.",
+  "type": "dataset",
+  "title": "《口科集要》一冊（京都大學附屬圖書館富士川文庫 コ/140，RB00002351） / Kōka shūyō — Oral and dental medicine in a Japanese manuscript attributed to Aoki Baiken",
+  "authors": [
+    {
+      "given-names": "Chen-Yu",
+      "family-names": "Chu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.2.0",
+  "date-released": "2026-12-19",
+  "license": "CC-BY-4.0",
+  "doi": "10.5281/zenodo.25414437",
+  "url": "https://doi.org/10.5281/zenodo.25414437",
+  "repository-code": "https://github.com/poplolioi11/kyoto-rb00002351-koka-shuyo",
+  "keywords": [
+    "History of medicine",
+    "醫學史",
+    "History of medicine in Japan",
+    "日本醫學史",
+    "History of dentistry",
+    "牙醫學史",
+    "Oral medicine",
+    "口腔醫學",
+    "Toothache",
+    "牙痛",
+    "Gum disease",
+    "牙齦疾病",
+    "Throat disorders",
+    "咽喉疾病",
+    "Medical manuscripts",
+    "醫學寫本",
+    "Kanbun",
+    "漢文",
+    "Katakana",
+    "片假名",
+    "Digital humanities",
+    "數位人文",
+    "Aoki Baiken",
+    "青木梅軒",
+    "Kōka shūyō",
+    "口科集要"
+  ],
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25414436",
+      "description": "All versions"
+    }
+  ]
+}
